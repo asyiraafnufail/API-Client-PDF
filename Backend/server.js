@@ -15,7 +15,7 @@ const fs = require('fs');
 const apiRoutes = require('./src/routes/api');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 5500;
 
 // ===========================================
 // Middleware
